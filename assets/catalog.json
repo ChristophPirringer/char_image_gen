@@ -15,5 +15,44 @@
         "alignment": "full_canvas"
     },
 
-    "assets": []
+    "assets": [
+        {
+            "id": "human_masculine_head_base_01",
+            "category": "anatomy",
+            "asset_type": "head_base",
+
+            "path": "assets/anatomy/human/masculine/head_base_01.png",
+
+            "ancestry": "human",
+            "anatomy_profile": "human_masculine",
+
+            "canvas_alignment": "full_canvas",
+            "render_order": 80,
+
+            "contains": [
+                "skull",
+                "forehead",
+                "temples",
+                "cheeks",
+                "jaw",
+                "chin",
+                "skin_shading"
+            ],
+
+            "excludes": [
+                "hair",
+                "ears",
+                "eyes",
+                "eyebrows",
+                "nose",
+                "mouth",
+                "facial_hair",
+                "neck",
+                "shoulders",
+                "clothing"
+            ],
+
+            "status": "prototype"
+        }
+    ]
 }
