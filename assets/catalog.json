@@ -1,0 +1,19 @@
+
+{
+    "schema_version": 1,
+
+    "canvas": {
+        "width": 128,
+        "height": 128,
+        "coordinate_origin": "top_left",
+        "background": "transparent"
+    },
+
+    "asset_rules": {
+        "format": "PNG",
+        "color_mode": "RGBA",
+        "alignment": "full_canvas"
+    },
+
+    "assets": []
+}
