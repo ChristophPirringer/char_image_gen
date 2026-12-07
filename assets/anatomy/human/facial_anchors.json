@@ -1,0 +1,22 @@
+
+{
+    "canvas": {
+      "width": 128,
+      "height": 128,
+      "coordinate_origin": "top_left"
+    },
+    "coordinate_convention": {
+      "left": "character_left",
+      "right": "character_right"
+    },
+    "default_anchors": {
+      "character_right_eye": [52, 50],
+      "character_left_eye": [76, 50],
+      "character_right_eyebrow": [52, 44],
+      "character_left_eyebrow": [76, 44],
+      "nose": [64, 59],
+      "mouth": [64, 70]
+    },
+    "head_overrides": {}
+  }
+  
