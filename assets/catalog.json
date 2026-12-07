@@ -17,42 +17,103 @@
 
     "assets": [
         {
-            "id": "human_masculine_head_base_01",
+            "id": "human_masculine_head_oval_01",
+            "path": "assets/anatomy/human/masculine/head_oval_01.png",
             "category": "anatomy",
             "asset_type": "head_base",
-
-            "path": "assets/anatomy/human/masculine/head_base_01.png",
-
             "ancestry": "human",
-            "anatomy_profile": "human_masculine",
-
-            "canvas_alignment": "full_canvas",
-            "render_order": 80,
-
-            "contains": [
-                "skull",
-                "forehead",
-                "temples",
-                "cheeks",
-                "jaw",
-                "chin",
-                "skin_shading"
-            ],
-
-            "excludes": [
-                "hair",
-                "ears",
-                "eyes",
-                "eyebrows",
-                "nose",
-                "mouth",
-                "facial_hair",
-                "neck",
-                "shoulders",
-                "clothing"
-            ],
-
-            "status": "prototype"
+            "anatomy_profile": "masculine",
+            "head_shape": "oval",
+            "facial_fullness": "average",
+            "render_order": 80
+        },
+        {
+            "id": "human_masculine_head_round_01",
+            "path": "assets/anatomy/human/masculine/head_round_01.png",
+            "category": "anatomy",
+            "asset_type": "head_base",
+            "ancestry": "human",
+            "anatomy_profile": "masculine",
+            "head_shape": "round",
+            "facial_fullness": "average",
+            "render_order": 80
+        },
+        {
+            "id": "human_masculine_head_square_01",
+            "path": "assets/anatomy/human/masculine/head_square_01.png",
+            "category": "anatomy",
+            "asset_type": "head_base",
+            "ancestry": "human",
+            "anatomy_profile": "masculine",
+            "head_shape": "square",
+            "facial_fullness": "average",
+            "render_order": 80
+        },
+        {
+            "id": "human_masculine_head_long_01",
+            "path": "assets/anatomy/human/masculine/head_long_01.png",
+            "category": "anatomy",
+            "asset_type": "head_base",
+            "ancestry": "human",
+            "anatomy_profile": "masculine",
+            "head_shape": "long",
+            "facial_fullness": "average",
+            "render_order": 80
+        },
+        {
+            "id": "human_masculine_head_heart_01",
+            "path": "assets/anatomy/human/masculine/head_heart_01.png",
+            "category": "anatomy",
+            "asset_type": "head_base",
+            "ancestry": "human",
+            "anatomy_profile": "masculine",
+            "head_shape": "heart",
+            "facial_fullness": "average",
+            "render_order": 80
+        },
+        {
+            "id": "human_masculine_head_triangular_01",
+            "path": "assets/anatomy/human/masculine/head_triangular_01.png",
+            "category": "anatomy",
+            "asset_type": "head_base",
+            "ancestry": "human",
+            "anatomy_profile": "masculine",
+            "head_shape": "triangular",
+            "facial_fullness": "average",
+            "render_order": 80
+        },
+        {
+            "id": "human_masculine_head_gaunt_01",
+            "path": "assets/anatomy/human/masculine/head_gaunt_01.png",
+            "category": "anatomy",
+            "asset_type": "head_base",
+            "ancestry": "human",
+            "anatomy_profile": "masculine",
+            "head_shape": null,
+            "facial_fullness": "gaunt",
+            "render_order": 80
+        },
+        {
+            "id": "human_masculine_head_rotund_01",
+            "path": "assets/anatomy/human/masculine/head_rotund_01.png",
+            "category": "anatomy",
+            "asset_type": "head_base",
+            "ancestry": "human",
+            "anatomy_profile": "masculine",
+            "head_shape": null,
+            "facial_fullness": "full",
+            "render_order": 80
+        },
+        {
+            "id": "human_masculine_head_angular_01",
+            "path": "assets/anatomy/human/masculine/head_angular_01.png",
+            "category": "anatomy",
+            "asset_type": "head_base",
+            "ancestry": "human",
+            "anatomy_profile": "masculine",
+            "head_shape": "angular",
+            "facial_fullness": null,
+            "render_order": 80
         }
     ]
 }
