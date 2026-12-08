@@ -1,0 +1,385 @@
+=================================================================
+SKIN PALETTE AUDIT
+=================================================================
+
+Assets analysed: 30
+
+-----------------------------------------------------------------
+ASSET: head_angular_01.png
+CATEGORY: masculine_heads
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:  1236
+#E0A87E RGB(224, 168, 126)     Pixels:   935
+#A46344 RGB(164, 99, 68)       Pixels:   568
+#7D4733 RGB(125, 71, 51)       Pixels:   550
+#3A2018 RGB(58, 32, 24)        Pixels:   200
+#F3C89E RGB(243, 200, 158)     Pixels:   129
+
+-----------------------------------------------------------------
+ASSET: head_gaunt_01.png
+CATEGORY: masculine_heads
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:   973
+#E0A87E RGB(224, 168, 126)     Pixels:   714
+#A46344 RGB(164, 99, 68)       Pixels:   449
+#7D4733 RGB(125, 71, 51)       Pixels:   441
+#3A2018 RGB(58, 32, 24)        Pixels:   184
+#F3C89E RGB(243, 200, 158)     Pixels:    97
+
+-----------------------------------------------------------------
+ASSET: head_heart_01.png
+CATEGORY: masculine_heads
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:  1150
+#E0A87E RGB(224, 168, 126)     Pixels:   900
+#A46344 RGB(164, 99, 68)       Pixels:   567
+#7D4733 RGB(125, 71, 51)       Pixels:   543
+#3A2018 RGB(58, 32, 24)        Pixels:   190
+#F3C89E RGB(243, 200, 158)     Pixels:   110
+
+-----------------------------------------------------------------
+ASSET: head_long_01.png
+CATEGORY: masculine_heads
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:  1126
+#E0A87E RGB(224, 168, 126)     Pixels:   786
+#A46344 RGB(164, 99, 68)       Pixels:   476
+#7D4733 RGB(125, 71, 51)       Pixels:   460
+#3A2018 RGB(58, 32, 24)        Pixels:   186
+#F3C89E RGB(243, 200, 158)     Pixels:   110
+
+-----------------------------------------------------------------
+ASSET: head_oval_01.png
+CATEGORY: masculine_heads
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:  1222
+#E0A87E RGB(224, 168, 126)     Pixels:   842
+#7D4733 RGB(125, 71, 51)       Pixels:   520
+#A46344 RGB(164, 99, 68)       Pixels:   513
+#3A2018 RGB(58, 32, 24)        Pixels:   194
+#F3C89E RGB(243, 200, 158)     Pixels:   113
+
+-----------------------------------------------------------------
+ASSET: head_rotund_01.png
+CATEGORY: masculine_heads
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:  1216
+#E0A87E RGB(224, 168, 126)     Pixels:  1130
+#7D4733 RGB(125, 71, 51)       Pixels:   589
+#A46344 RGB(164, 99, 68)       Pixels:   549
+#3A2018 RGB(58, 32, 24)        Pixels:   212
+#F3C89E RGB(243, 200, 158)     Pixels:   150
+
+-----------------------------------------------------------------
+ASSET: head_round_01.png
+CATEGORY: masculine_heads
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:  1230
+#E0A87E RGB(224, 168, 126)     Pixels:   999
+#7D4733 RGB(125, 71, 51)       Pixels:   553
+#A46344 RGB(164, 99, 68)       Pixels:   528
+#3A2018 RGB(58, 32, 24)        Pixels:   206
+#F3C89E RGB(243, 200, 158)     Pixels:   106
+
+-----------------------------------------------------------------
+ASSET: head_square_01.png
+CATEGORY: masculine_heads
+UNIQUE COLOURS: 6
+
+#E0A87E RGB(224, 168, 126)     Pixels:  1209
+#C88862 RGB(200, 136, 98)      Pixels:  1142
+#A46344 RGB(164, 99, 68)       Pixels:   589
+#7D4733 RGB(125, 71, 51)       Pixels:   576
+#3A2018 RGB(58, 32, 24)        Pixels:   214
+#F3C89E RGB(243, 200, 158)     Pixels:   114
+
+-----------------------------------------------------------------
+ASSET: head_triangular_01.png
+CATEGORY: masculine_heads
+UNIQUE COLOURS: 6
+
+#E0A87E RGB(224, 168, 126)     Pixels:  1153
+#C88862 RGB(200, 136, 98)      Pixels:   920
+#A46344 RGB(164, 99, 68)       Pixels:   564
+#7D4733 RGB(125, 71, 51)       Pixels:   483
+#3A2018 RGB(58, 32, 24)        Pixels:   208
+#F3C89E RGB(243, 200, 158)     Pixels:    88
+
+-----------------------------------------------------------------
+ASSET: head_angular_01.png
+CATEGORY: feminine_heads
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:  1053
+#E0A87E RGB(224, 168, 126)     Pixels:   820
+#A46344 RGB(164, 99, 68)       Pixels:   479
+#7D4733 RGB(125, 71, 51)       Pixels:   454
+#3A2018 RGB(58, 32, 24)        Pixels:   184
+#F3C89E RGB(243, 200, 158)     Pixels:   114
+
+-----------------------------------------------------------------
+ASSET: head_gaunt_01.png
+CATEGORY: feminine_heads
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:   936
+#E0A87E RGB(224, 168, 126)     Pixels:   683
+#A46344 RGB(164, 99, 68)       Pixels:   452
+#7D4733 RGB(125, 71, 51)       Pixels:   409
+#3A2018 RGB(58, 32, 24)        Pixels:   180
+#F3C89E RGB(243, 200, 158)     Pixels:    88
+
+-----------------------------------------------------------------
+ASSET: head_heart_01.png
+CATEGORY: feminine_heads
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:  1167
+#E0A87E RGB(224, 168, 126)     Pixels:   881
+#A46344 RGB(164, 99, 68)       Pixels:   543
+#7D4733 RGB(125, 71, 51)       Pixels:   525
+#3A2018 RGB(58, 32, 24)        Pixels:   190
+#F3C89E RGB(243, 200, 158)     Pixels:   110
+
+-----------------------------------------------------------------
+ASSET: head_long_01.png
+CATEGORY: feminine_heads
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:  1089
+#E0A87E RGB(224, 168, 126)     Pixels:   745
+#A46344 RGB(164, 99, 68)       Pixels:   459
+#7D4733 RGB(125, 71, 51)       Pixels:   446
+#3A2018 RGB(58, 32, 24)        Pixels:   184
+#F3C89E RGB(243, 200, 158)     Pixels:   103
+
+-----------------------------------------------------------------
+ASSET: head_oval_01.png
+CATEGORY: feminine_heads
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:  1181
+#E0A87E RGB(224, 168, 126)     Pixels:   837
+#A46344 RGB(164, 99, 68)       Pixels:   531
+#7D4733 RGB(125, 71, 51)       Pixels:   516
+#3A2018 RGB(58, 32, 24)        Pixels:   192
+#F3C89E RGB(243, 200, 158)     Pixels:   123
+
+-----------------------------------------------------------------
+ASSET: head_rotund_01.png
+CATEGORY: feminine_heads
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:  1156
+#E0A87E RGB(224, 168, 126)     Pixels:  1106
+#7D4733 RGB(125, 71, 51)       Pixels:   565
+#A46344 RGB(164, 99, 68)       Pixels:   544
+#3A2018 RGB(58, 32, 24)        Pixels:   208
+#F3C89E RGB(243, 200, 158)     Pixels:   149
+
+-----------------------------------------------------------------
+ASSET: head_round_01.png
+CATEGORY: feminine_heads
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:  1125
+#E0A87E RGB(224, 168, 126)     Pixels:   997
+#A46344 RGB(164, 99, 68)       Pixels:   545
+#7D4733 RGB(125, 71, 51)       Pixels:   517
+#3A2018 RGB(58, 32, 24)        Pixels:   200
+#F3C89E RGB(243, 200, 158)     Pixels:    96
+
+-----------------------------------------------------------------
+ASSET: head_square_01.png
+CATEGORY: feminine_heads
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:  1176
+#E0A87E RGB(224, 168, 126)     Pixels:  1072
+#A46344 RGB(164, 99, 68)       Pixels:   578
+#7D4733 RGB(125, 71, 51)       Pixels:   540
+#3A2018 RGB(58, 32, 24)        Pixels:   206
+#F3C89E RGB(243, 200, 158)     Pixels:   108
+
+-----------------------------------------------------------------
+ASSET: head_triangular_01.png
+CATEGORY: feminine_heads
+UNIQUE COLOURS: 6
+
+#E0A87E RGB(224, 168, 126)     Pixels:  1101
+#C88862 RGB(200, 136, 98)      Pixels:   893
+#A46344 RGB(164, 99, 68)       Pixels:   526
+#7D4733 RGB(125, 71, 51)       Pixels:   464
+#3A2018 RGB(58, 32, 24)        Pixels:   202
+#F3C89E RGB(243, 200, 158)     Pixels:    84
+
+-----------------------------------------------------------------
+ASSET: ears_close_set_01.png
+CATEGORY: ears
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:   155
+#A46344 RGB(164, 99, 68)       Pixels:   150
+#3A2018 RGB(58, 32, 24)        Pixels:    74
+#7D4733 RGB(125, 71, 51)       Pixels:    21
+#E0A87E RGB(224, 168, 126)     Pixels:    17
+#F3C89E RGB(243, 200, 158)     Pixels:     7
+
+-----------------------------------------------------------------
+ASSET: ears_flared_01.png
+CATEGORY: ears
+UNIQUE COLOURS: 6
+
+#A46344 RGB(164, 99, 68)       Pixels:   223
+#C88862 RGB(200, 136, 98)      Pixels:   218
+#3A2018 RGB(58, 32, 24)        Pixels:    84
+#7D4733 RGB(125, 71, 51)       Pixels:    41
+#E0A87E RGB(224, 168, 126)     Pixels:    25
+#F3C89E RGB(243, 200, 158)     Pixels:     5
+
+-----------------------------------------------------------------
+ASSET: ears_large_01.png
+CATEGORY: ears
+UNIQUE COLOURS: 6
+
+#A46344 RGB(164, 99, 68)       Pixels:   246
+#C88862 RGB(200, 136, 98)      Pixels:   242
+#3A2018 RGB(58, 32, 24)        Pixels:    92
+#7D4733 RGB(125, 71, 51)       Pixels:    45
+#E0A87E RGB(224, 168, 126)     Pixels:    32
+#F3C89E RGB(243, 200, 158)     Pixels:     9
+
+-----------------------------------------------------------------
+ASSET: ears_notched_left_01.png
+CATEGORY: ears
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:   173
+#A46344 RGB(164, 99, 68)       Pixels:   172
+#3A2018 RGB(58, 32, 24)        Pixels:    78
+#7D4733 RGB(125, 71, 51)       Pixels:    26
+#E0A87E RGB(224, 168, 126)     Pixels:    25
+#F3C89E RGB(243, 200, 158)     Pixels:     7
+
+-----------------------------------------------------------------
+ASSET: ears_notched_right_01.png
+CATEGORY: ears
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:   178
+#A46344 RGB(164, 99, 68)       Pixels:   169
+#3A2018 RGB(58, 32, 24)        Pixels:    78
+#7D4733 RGB(125, 71, 51)       Pixels:    29
+#E0A87E RGB(224, 168, 126)     Pixels:    21
+#F3C89E RGB(243, 200, 158)     Pixels:     6
+
+-----------------------------------------------------------------
+ASSET: ears_small_01.png
+CATEGORY: ears
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:   138
+#A46344 RGB(164, 99, 68)       Pixels:   134
+#3A2018 RGB(58, 32, 24)        Pixels:    70
+#7D4733 RGB(125, 71, 51)       Pixels:    16
+#E0A87E RGB(224, 168, 126)     Pixels:    13
+#F3C89E RGB(243, 200, 158)     Pixels:     5
+
+-----------------------------------------------------------------
+ASSET: ears_split_lobe_left_01.png
+CATEGORY: ears
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:   177
+#A46344 RGB(164, 99, 68)       Pixels:   176
+#3A2018 RGB(58, 32, 24)        Pixels:    86
+#7D4733 RGB(125, 71, 51)       Pixels:    27
+#E0A87E RGB(224, 168, 126)     Pixels:    26
+#F3C89E RGB(243, 200, 158)     Pixels:     7
+
+-----------------------------------------------------------------
+ASSET: ears_split_lobe_right_01.png
+CATEGORY: ears
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:   182
+#A46344 RGB(164, 99, 68)       Pixels:   171
+#3A2018 RGB(58, 32, 24)        Pixels:    86
+#7D4733 RGB(125, 71, 51)       Pixels:    28
+#E0A87E RGB(224, 168, 126)     Pixels:    25
+#F3C89E RGB(243, 200, 158)     Pixels:     7
+
+-----------------------------------------------------------------
+ASSET: ears_standard_01.png
+CATEGORY: ears
+UNIQUE COLOURS: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:   203
+#A46344 RGB(164, 99, 68)       Pixels:   198
+#3A2018 RGB(58, 32, 24)        Pixels:    84
+#7D4733 RGB(125, 71, 51)       Pixels:    31
+#E0A87E RGB(224, 168, 126)     Pixels:    26
+#F3C89E RGB(243, 200, 158)     Pixels:     6
+
+-----------------------------------------------------------------
+ASSET: nose_standard_01.png
+CATEGORY: noses
+UNIQUE COLOURS: 5
+
+#A46344 RGB(164, 99, 68)       Pixels:    31
+#C88862 RGB(200, 136, 98)      Pixels:    21
+#E0A87E RGB(224, 168, 126)     Pixels:    20
+#7D4733 RGB(125, 71, 51)       Pixels:     4
+#F3C89E RGB(243, 200, 158)     Pixels:     3
+
+-----------------------------------------------------------------
+ASSET: body_base_01.png
+CATEGORY: body
+UNIQUE COLOURS: 5
+
+#C88862 RGB(200, 136, 98)      Pixels:  1524
+#E0A87E RGB(224, 168, 126)     Pixels:  1395
+#A46344 RGB(164, 99, 68)       Pixels:   762
+#7D4733 RGB(125, 71, 51)       Pixels:   385
+#F3C89E RGB(243, 200, 158)     Pixels:   276
+
+-----------------------------------------------------------------
+ASSET: body_base_01.png
+CATEGORY: body
+UNIQUE COLOURS: 5
+
+#E0A87E RGB(224, 168, 126)     Pixels:  1608
+#C88862 RGB(200, 136, 98)      Pixels:  1047
+#A46344 RGB(164, 99, 68)       Pixels:   681
+#7D4733 RGB(125, 71, 51)       Pixels:   353
+#F3C89E RGB(243, 200, 158)     Pixels:   319
+
+=================================================================
+AGGREGATE COLOUR PALETTE
+=================================================================
+
+Total unique RGB colours: 6
+
+#C88862 RGB(200, 136, 98)      Pixels:   24249 Assets: 30
+    Used in: head_angular_01.png, head_gaunt_01.png, head_heart_01.png, head_long_01.png, head_oval_01.png, head_rotund_01.png, head_round_01.png, head_square_01.png, head_triangular_01.png, head_angular_01.png, head_gaunt_01.png, head_heart_01.png, head_long_01.png, head_oval_01.png, head_rotund_01.png, head_round_01.png, head_square_01.png, head_triangular_01.png, ears_close_set_01.png, ears_flared_01.png, ears_large_01.png, ears_notched_left_01.png, ears_notched_right_01.png, ears_small_01.png, ears_split_lobe_left_01.png, ears_split_lobe_right_01.png, ears_standard_01.png, nose_standard_01.png, body_base_01.png, body_base_01.png
+#E0A87E RGB(224, 168, 126)     Pixels:   20143 Assets: 30
+    Used in: head_angular_01.png, head_gaunt_01.png, head_heart_01.png, head_long_01.png, head_oval_01.png, head_rotund_01.png, head_round_01.png, head_square_01.png, head_triangular_01.png, head_angular_01.png, head_gaunt_01.png, head_heart_01.png, head_long_01.png, head_oval_01.png, head_rotund_01.png, head_round_01.png, head_square_01.png, head_triangular_01.png, ears_close_set_01.png, ears_flared_01.png, ears_large_01.png, ears_notched_left_01.png, ears_notched_right_01.png, ears_small_01.png, ears_split_lobe_left_01.png, ears_split_lobe_right_01.png, ears_standard_01.png, nose_standard_01.png, body_base_01.png, body_base_01.png
+#A46344 RGB(164, 99, 68)       Pixels:   12573 Assets: 30
+    Used in: head_angular_01.png, head_gaunt_01.png, head_heart_01.png, head_long_01.png, head_oval_01.png, head_rotund_01.png, head_round_01.png, head_square_01.png, head_triangular_01.png, head_angular_01.png, head_gaunt_01.png, head_heart_01.png, head_long_01.png, head_oval_01.png, head_rotund_01.png, head_round_01.png, head_square_01.png, head_triangular_01.png, ears_close_set_01.png, ears_flared_01.png, ears_large_01.png, ears_notched_left_01.png, ears_notched_right_01.png, ears_small_01.png, ears_split_lobe_left_01.png, ears_split_lobe_right_01.png, ears_standard_01.png, nose_standard_01.png, body_base_01.png, body_base_01.png
+#7D4733 RGB(125, 71, 51)       Pixels:   10157 Assets: 30
+    Used in: head_angular_01.png, head_gaunt_01.png, head_heart_01.png, head_long_01.png, head_oval_01.png, head_rotund_01.png, head_round_01.png, head_square_01.png, head_triangular_01.png, head_angular_01.png, head_gaunt_01.png, head_heart_01.png, head_long_01.png, head_oval_01.png, head_rotund_01.png, head_round_01.png, head_square_01.png, head_triangular_01.png, ears_close_set_01.png, ears_flared_01.png, ears_large_01.png, ears_notched_left_01.png, ears_notched_right_01.png, ears_small_01.png, ears_split_lobe_left_01.png, ears_split_lobe_right_01.png, ears_standard_01.png, nose_standard_01.png, body_base_01.png, body_base_01.png
+#3A2018 RGB(58, 32, 24)        Pixels:    4272 Assets: 27
+    Used in: head_angular_01.png, head_gaunt_01.png, head_heart_01.png, head_long_01.png, head_oval_01.png, head_rotund_01.png, head_round_01.png, head_square_01.png, head_triangular_01.png, head_angular_01.png, head_gaunt_01.png, head_heart_01.png, head_long_01.png, head_oval_01.png, head_rotund_01.png, head_round_01.png, head_square_01.png, head_triangular_01.png, ears_close_set_01.png, ears_flared_01.png, ears_large_01.png, ears_notched_left_01.png, ears_notched_right_01.png, ears_small_01.png, ears_split_lobe_left_01.png, ears_split_lobe_right_01.png, ears_standard_01.png
+#F3C89E RGB(243, 200, 158)     Pixels:    2649 Assets: 30
+    Used in: head_angular_01.png, head_gaunt_01.png, head_heart_01.png, head_long_01.png, head_oval_01.png, head_rotund_01.png, head_round_01.png, head_square_01.png, head_triangular_01.png, head_angular_01.png, head_gaunt_01.png, head_heart_01.png, head_long_01.png, head_oval_01.png, head_rotund_01.png, head_round_01.png, head_square_01.png, head_triangular_01.png, ears_close_set_01.png, ears_flared_01.png, ears_large_01.png, ears_notched_left_01.png, ears_notched_right_01.png, ears_small_01.png, ears_split_lobe_left_01.png, ears_split_lobe_right_01.png, ears_standard_01.png, nose_standard_01.png, body_base_01.png, body_base_01.png
+
+=================================================================
+END OF AUDIT
+=================================================================

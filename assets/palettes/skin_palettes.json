@@ -1,0 +1,43 @@
+
+{
+  "source_palette": {
+    "highlight": "#F3C89E",
+    "light": "#E0A87E",
+    "base": "#C88862",
+    "shadow": "#A46344",
+    "deep_shadow": "#7D4733",
+    "preserved": [
+      "#3A2018"
+    ]
+  },
+  "palettes": {
+    "light": {
+      "highlight": "#F8E1CA",
+      "light": "#F0CBAA",
+      "base": "#DAA27D",
+      "shadow": "#B77A59",
+      "deep_shadow": "#89553E"
+    },
+    "medium": {
+      "highlight": "#F3C89E",
+      "light": "#E0A87E",
+      "base": "#C88862",
+      "shadow": "#A46344",
+      "deep_shadow": "#7D4733"
+    },
+    "olive": {
+      "highlight": "#E6D2B5",
+      "light": "#C7A47D",
+      "base": "#A98760",
+      "shadow": "#806044",
+      "deep_shadow": "#5D4433"
+    },
+    "dark": {
+      "highlight": "#C99B78",
+      "light": "#B17C5C",
+      "base": "#89583F",
+      "shadow": "#68412F",
+      "deep_shadow": "#482D24"
+    }
+  }
+}
